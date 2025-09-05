@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+database.db
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# FastAPI / Uvicorn
+*.log
+
+# Node / React
+node_modules/
+dist/
+build/
+
+# IDE / Editors
+.vscode/
+.idea/
+.DS_Store
+*.swp
